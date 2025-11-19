@@ -3,3 +3,6 @@ public/
 output.css
 input.css
 files/
+.env
+dist/
+build/
